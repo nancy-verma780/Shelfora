@@ -15,34 +15,43 @@
 It counts every product, notices what's selling fast,<br/>
 and tells the manager what to refill first.
 
-<br/>
+<br/><br/>
 
-[🎬 Demo](#-demo)&nbsp;&nbsp; [🛒 Problem](#-the-problem)&nbsp;&nbsp; [💡 How it works](#-how-it-works)&nbsp;&nbsp; [✨ Features](#-features)&nbsp;&nbsp; [👨‍💻 Team](#-meet-the-team)
+<a href="docs/shelfora-demo.mp4"><img src="docs/shelfora-preview.svg" width="100%" alt="Illustration: a shelf is scanned, a gap appears and the manager gets an urgent alert"/></a>
 
-</div>
-
-<br/>
-
-### 🎬 Demo
-
-<div align="center">
-
-<a href="docs/shelfora-demo.mp4">
-  <img src="docs/shelfora-preview.gif" width="300" alt="Shelfora detecting an empty slot and alerting the store manager"/>
-</a>
-
-**👆 Click to watch with sound**
+<sub>Illustration of the idea. Click it to watch the demo video.</sub>
 
 </div>
 
 <br/>
 
-### 🛒 The problem
+### 🎮 Can you spot the empty shelf?
 
-> A customer comes in for juice, finds an empty shelf, and leaves.<br/>
-> Nobody notices until the end of the day.
+Pick a shelf and click to check it.
 
-The products that run out first are usually the ones selling best.
+<details>
+<summary>🥛 🥛 🥛 🥛 &nbsp; <b>Shelf 1</b></summary>
+<br/>
+
+✅ Fully stocked. No action needed.
+
+</details>
+
+<details>
+<summary>🧃 🧃 ⬜ 🧃 &nbsp; <b>Shelf 2</b></summary>
+<br/>
+
+🚨 **Gap found!** If juice sells fast, this goes to the top of the refill list.
+
+</details>
+
+<details>
+<summary>🍪 🍪 🍪 🍪 &nbsp; <b>Shelf 3</b></summary>
+<br/>
+
+✅ Fully stocked. No action needed.
+
+</details>
 
 <br/>
 
@@ -106,17 +115,13 @@ flowchart LR
 
 <br/>
 
-### 👨‍💻 Meet the team
+### 👨‍💻 Team
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/nancy-verma780/"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0C7A68,100:2BB596&height=300&text=Nancy%20Verma&fontSize=90&fontColor=ffffff&fontAlignY=42&desc=CSE%20(AI%20%26%20ML)&descSize=50&descAlignY=72" width="260" alt="Nancy Verma, CSE (AI and ML)"/></a>
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:111F68,100:3776AB&height=300&text=Satyam&fontSize=90&fontColor=ffffff&fontAlignY=42&desc=Team%20Member&descSize=50&descAlignY=72" width="260" alt="Satyam, team member"/>
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:C9861A,100:F2B33D&height=300&text=Bhaskar%20Pandey&fontSize=90&fontColor=ffffff&fontAlignY=42&desc=CSE%20(AI%20%26%20ML)&descSize=50&descAlignY=72" width="260" alt="Bhaskar Pandey, CSE (AI and ML)"/>
+Nancy Verma &nbsp;•&nbsp; Satyam &nbsp;•&nbsp; Bhaskar Pandey
 
-<br/>
-
-<a href="https://www.linkedin.com/in/nancy-verma780/"><img src="https://img.shields.io/badge/Connect_with_Nancy-0A66C2?style=for-the-badge&logo=linkedin" alt="Nancy Verma on LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/nancy-verma780/"><img src="https://img.shields.io/badge/Connect_with_Nancy-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect with Nancy on LinkedIn"/></a>
 
 <br/><br/>
 
