@@ -119,14 +119,14 @@ flowchart LR
 
 <div align="center">
 
-Nancy Verma &nbsp;•&nbsp; Satyam &nbsp;•&nbsp; Bhaskar Pandey
+Nancy Verma &nbsp;•&nbsp; Satyam Pandey &nbsp;•&nbsp; Bhaskar Pandey
 
-<a href="https://www.linkedin.com/in/nancy-verma780/"><img src="https://img.shields.io/badge/Connect_with_Nancy-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect with Nancy on LinkedIn"/></a>
 
-<br/><br/>
 
 ⭐ **Like Shelfora? Give this repo a star!** ⭐
+<a href="https://www.linkedin.com/in/nancy-verma780/"><img src="https://img.shields.io/badge/Connect_with_Nancy-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/></a>
 
+<br/><br/>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C7A68,100:2BB596&height=100&section=footer" width="100%" alt=""/>
 
 </div>
